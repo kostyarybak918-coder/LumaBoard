@@ -1,0 +1,22 @@
+name: LumaBoard
+version: 1.0
+main: ru.lumaboard.LumaBoard
+author: LumaBoard
+description: Настраиваемый интерфейс сервера с управлением прямо в Minecraft
+api-version: 1.13
+softdepend: [Vault, PlaceholderAPI]
+commands:
+  lb:
+    description: Главное управление LumaBoard
+    usage: /lb
+    aliases: [lumaboard]
+  links:
+    description: Ссылки сервера
+    usage: /links
+permissions:
+  lumaboard.admin:
+    description: Полный доступ к настройкам LumaBoard
+    default: op
+  lumaboard.use:
+    description: Использование пользовательских функций LumaBoard
+    default: true

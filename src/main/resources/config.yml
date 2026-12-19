@@ -1,0 +1,51 @@
+language: ru
+
+scoreboard:
+  enabled: true
+  title: "&b&lLUMA &f&lNETWORK"
+  refresh-ticks: 1
+  lines:
+    - "&7&m----------------"
+    - "&fИгрок: &b%player%"
+    - "&fПривилегия: &6%rank%"
+    - "&fКлан: &b%clan%"
+    - "&fМир: &b%world%"
+    - "&fКоординаты: &b%x% %y% %z%"
+    - "&fЗдоровье: &c%health%❤"
+    - "&fУровень: &a%level%"
+    - "&fОнлайн: &b%online%&7/&b%max_players%"
+    - "&fПинг: &b%ping% ms"
+    - "&7&m----------------"
+    - "&fУбийства: &a%kills%"
+    - "&fСмерти: &c%deaths%"
+    - "&fK/D: &e%kdr%"
+    - "&7&m----------------"
+    - "&fДонат: &a%donations%"
+
+tab:
+  enabled: true
+  header:
+    - "&b&lLUMA NETWORK"
+    - "&7Добро пожаловать, &f%player%"
+  footer:
+    - "&fОнлайн: &b%online%&7/&b%max_players% &8| &fПинг: &b%ping% ms"
+    - "&aДонат: &f%donations%"
+    - "&bСайт: &f%website%"
+    - "&9VK: &f%vk% &8| &bTelegram: &f%telegram%"
+    - "&5Discord: &f%discord%"
+
+bossbar:
+  enabled: false
+  text: "&b&lLUMA NETWORK &7• &fОнлайн: &b%online%"
+  color: BLUE
+  style: SOLID
+
+links:
+  website: "https://example.com"
+  donations: "https://example.com/donate"
+  vk: "https://vk.com/"
+  telegram: "https://t.me/"
+  discord: "https://discord.com/"
+
+integrations:
+  clan-placeholder: ""
